@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(205, 136, 205);
+            color: white;
+            font-family: 'Oswald', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 89px;
+            background-color: purple;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 24px;
+        }
+
+        nav ul li {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: beige;
+        }
+
+        .right {
+            font-size: 1.5rem;
+        }
+
+        .first {
+            display: flex;
+            justify-content: space-around;
+            margin: 23px 0;
+        }
+
+        .first div {
+            width: 30%;
+        }
+
+        .leftsection {
+            height: 5em;
+            font-size: 2.5rem;
+        }
+
+        .rightsection img {
+            width: 80px;
+            margin: 50px 0;
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="right">My Portfolio</div>
+            <div class="left">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills and Interests</a></li>
+                    <li><a href="#contact">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="first">
+            <div class="leftsection">Hey!I am Angel.<br>Welcome to my Universe!
+                <span id="element"></span>
+            </div>
+            <div class="rightsection"><img src="unnamed.png" alt=""></div>
+        </section>
+        <section class="second id=" about">
+            <h1>About</h1>
+            <p>My name is Angel Gupta. I am learning web development.</p>
+        </section>
+        <section id="skills">
+            <h1>Skills and Interests</h1>
+            <p>I know basic html, css ,will be studying js, nodejs . I am interested in programming languages such as
+                python,c and am eager to learn more. </p>
+        </section>
+
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>Phone number: 9007694989 <br> KIIT mail id:2505008@kiit.ac.in <br> github profile link:<a>
+                    href=https://github.com/angelgupta-ux</a> </p>
+        </section>
+
+
+
+
+
+    </main>
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['  I am a student', '&amp; I want to explore web development.'],
+            typeSpeed: 50,
+        });
+    </script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+</body>
+
+</html>
